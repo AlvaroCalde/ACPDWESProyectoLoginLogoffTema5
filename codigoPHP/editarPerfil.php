@@ -14,6 +14,11 @@ if (isset($_REQUEST['cancelar'])) {
     exit;
 }
 
+if (isset($_REQUEST['cambiarPassword'])) {
+    header("Location: ./cambiarPassword.php");
+    exit;
+}
+
 $aError = ['descripcion' => ""];
 
 // CAMBIO A ARRAY
